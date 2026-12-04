@@ -16,8 +16,7 @@ do
      LOCAL_PATH="${PRE_LOCAL_PATH}/${FILE_NAME}"
 
      wget "${URL}" -O "${LOCAL_PATH}"
-     gzip "${LOCAL_PATH}"
 done
-w
+
 # show files in that dir
 ls -lh "${PRE_LOCAL_PATH}"
